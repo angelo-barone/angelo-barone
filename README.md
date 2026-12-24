@@ -1,15 +1,17 @@
+<img src="img/snowy-ottawa.png" alt="Pixel art of a snowy night on the Rideau Canal in Ottawa, with skaters and Parliament Hill">
+
 # Angelo Barone
 
-First year Mechanical Engineering and Computing Technology student at the University of Ottawa. I build software tools with Claude: I decide what they do, set the rules and test them.
+Mechanical Engineering and Computing Technology, first year, University of Ottawa.
+Looking for summer 2027 internships in AI, robotics and hardware.
 
-## Projects
+## Built
 
-- [Poker bot](https://github.com/angelo-barone/poker-hackathon-bot): solo entry at the IEEE uOttawa x Larus Poker Bot Hackathon. A heads up No Limit Hold'em bot in Python. 1st of 21 in qualification, 2nd overall, and the Best Exploitative Strategy prize.
-- [PPL x2 Logbook](https://github.com/angelo-barone/exercise-tracker): offline gym logbook for my phone. Logs weight, reps and effort, suggests the next weight, and has 290 automated test checks. [Live app](https://angelo-barone.github.io/exercise-tracker/)
-- [Northwind Complaint Triage Desk](https://github.com/angelo-barone/hackthehill-cgi-track): AI complaint triage my team built in 38 hours at Hack the Hill III. Staff approve every reply, and an AI off switch runs the same steps on fixed rules.
-- [Word of the Week](https://github.com/angelo-barone/definitions): the same word of the week on iPhone and Windows from one shared list.
+* [Poker bot](https://github.com/angelo-barone/poker-hackathon-bot): 1st of 21 in qualification, 2nd overall, Best Exploitative Strategy prize. Solo, Python, one day.
+* Cable line safety retrofit: 1st place case competition. Proposed design, team of six.
+* [Complaint triage desk](https://github.com/angelo-barone/hackthehill-cgi-track): team build in 38 hours. Staff approve every AI drafted reply.
+* [Gym logbook](https://github.com/angelo-barone/exercise-tracker): offline app I use to log workouts. [Try it](https://angelo-barone.github.io/exercise-tracker/)
 
-## Contact
+Software here is built with Claude Code: I set the direction and test it.
 
-- LinkedIn: https://www.linkedin.com/in/angelofbarone
-- Email: angelo.f.barone@gmail.com
+[Portfolio](https://angelo-barone.github.io) · [LinkedIn](https://www.linkedin.com/in/angelofbarone) · angelo.f.barone@gmail.com
