@@ -7,7 +7,7 @@ Looking for a summer 2027 internship.
 
 ## Projects
 
-* [Poker bot](https://github.com/angelo-barone/poker-hackathon-bot): 1st of 21 in qualification, 2nd overall, Best Exploitative Strategy prize. Solo, Python, one day.
+* [Heads up poker bot, Best Exploitative Strategy](https://github.com/angelo-barone/poker-hackathon-bot): 1st of 21 in qualification, 2nd overall. Solo, Python, one day.
 * Cable line safety retrofit: 1st place case competition. Proposed design, team of six.
 * [Complaint triage desk](https://github.com/angelo-barone/hackthehill-cgi-track): team build in 38 hours. Staff approve every AI drafted reply.
 * [Gym logbook](https://github.com/angelo-barone/exercise-tracker): offline app I use to log workouts. [Try it](https://angelo-barone.github.io/exercise-tracker/)
