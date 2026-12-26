@@ -14,4 +14,4 @@ Looking for a summer 2027 internship.
 
 My own software here is built with Claude Code: I set the direction and test it.
 
-[Portfolio](https://angelo-barone.github.io) · [LinkedIn](https://www.linkedin.com/in/angelofbarone) · angelo.f.barone@gmail.com
+[Portfolio](https://angelobarone.pages.dev) · [LinkedIn](https://www.linkedin.com/in/angelofbarone) · angelo.f.barone@gmail.com
